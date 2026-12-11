@@ -5,8 +5,7 @@ import { codeHeader } from './src/lib/codeHeader.ts';
 
 // https://astro.build/config
 export default defineConfig({
-  site: 'https://liljimmyk99.github.io',
-  base: '/about-me',
+  site: 'https://jimmykane.dev',
   integrations: [
     mdx(),
     // The 404 is excluded automatically; /styleguide is a temporary internal page

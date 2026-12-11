@@ -4,7 +4,7 @@ import { readdirSync, readFileSync, existsSync, statSync } from 'node:fs';
 import { join, relative, sep } from 'node:path';
 
 const dist = new URL('../dist/', import.meta.url).pathname;
-const base = '/about-me';
+const base = '';
 
 function* htmlFiles(dir) {
   for (const name of readdirSync(dir)) {
@@ -31,7 +31,7 @@ function hasId(file, id) {
 }
 
 // Targets known to be missing until content lands. Delete each entry once its file exists.
-const pending = new Set(['/about-me/resume.pdf']);
+const pending = new Set(['/resume.pdf']);
 
 const problems = [];
 let checked = 0;
