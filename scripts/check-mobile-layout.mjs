@@ -10,7 +10,7 @@ import { extname, join, relative, sep } from 'node:path';
 import { chromium } from 'playwright-core';
 
 const dist = new URL('../dist/', import.meta.url).pathname;
-const base = '/about-me';
+const base = '';
 const widths = [320, 375];
 const minTarget = 24;
 
